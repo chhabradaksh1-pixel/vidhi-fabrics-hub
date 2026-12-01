@@ -9,6 +9,7 @@ import specSamples from "@/assets/spec-samples.webp";
 import organza from "@/assets/fabric-beaded-organza.jpg";
 import { DRESS_MATERIAL_ONLINE_GUIDE } from "@/content/dress-material-online-guide";
 import { SURAT_DRESS_MATERIAL_MARKET_GUIDE } from "@/content/surat-dress-material-market-guide";
+import { WEDDING_SEASON_RESELLER_GUIDE } from "@/content/wedding-season-reseller-stock-guide";
 import { HOME_BUSINESS_GUIDE } from "@/content/home-business-guide";
 import { POLYESTER_BUYING_GUIDE } from "@/content/polyester-buying-guide";
 import type { Lang } from "@/content/translations";
@@ -2742,6 +2743,7 @@ export const JOURNAL: JournalArticle[] = [
   POLYESTER_BUYING_GUIDE,
   DRESS_MATERIAL_ONLINE_GUIDE,
   SURAT_DRESS_MATERIAL_MARKET_GUIDE,
+  WEDDING_SEASON_RESELLER_GUIDE,
 ];
 
 const WHATSAPP_INTRO: Record<Lang, (title: string) => string> = {

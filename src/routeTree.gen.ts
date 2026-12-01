@@ -25,6 +25,7 @@ import { Route as SareeWholesaleForResellersRouteImport } from './routes/saree-w
 import { Route as StartSuitSareeBusinessFromHomeRouteImport } from './routes/start-suit-saree-business-from-home'
 import { Route as SuratDressMaterialWholesaleMarketOnlineRouteImport } from './routes/surat-dress-material-wholesale-market-online'
 import { Route as UnstitchedSuitsWholesaleSuratRouteImport } from './routes/unstitched-suits-wholesale-surat'
+import { Route as WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport } from './routes/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as HiAboutRouteImport } from './routes/hi_.about'
@@ -40,6 +41,7 @@ import { Route as HiSareeWholesaleForResellersRouteImport } from './routes/hi_.s
 import { Route as HiStartSuitSareeBusinessFromHomeRouteImport } from './routes/hi_.start-suit-saree-business-from-home'
 import { Route as HiSuratDressMaterialWholesaleMarketOnlineRouteImport } from './routes/hi_.surat-dress-material-wholesale-market-online'
 import { Route as HiUnstitchedSuitsWholesaleSuratRouteImport } from './routes/hi_.unstitched-suits-wholesale-surat'
+import { Route as HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport } from './routes/hi_.what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
 import { Route as HiBlogIndexRouteImport } from './routes/hi_.blog.index'
 import { Route as HiBlogSlugRouteImport } from './routes/hi_.blog.$slug'
 
@@ -133,6 +135,12 @@ const UnstitchedSuitsWholesaleSuratRoute =
     path: '/unstitched-suits-wholesale-surat',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute =
+  WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport.update({
+    id: '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season',
+    path: '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -218,6 +226,14 @@ const HiUnstitchedSuitsWholesaleSuratRoute =
     path: '/hi/unstitched-suits-wholesale-surat',
     getParentRoute: () => rootRouteImport,
   } as any)
+const HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute =
+  HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport.update(
+    {
+      id: '/hi_/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season',
+      path: '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
 const HiBlogIndexRoute = HiBlogIndexRouteImport.update({
   id: '/hi_/blog/',
   path: '/hi/blog/',
@@ -246,6 +262,7 @@ export interface FileRoutesByFullPath {
   '/start-suit-saree-business-from-home': typeof StartSuitSareeBusinessFromHomeRoute
   '/surat-dress-material-wholesale-market-online': typeof SuratDressMaterialWholesaleMarketOnlineRoute
   '/unstitched-suits-wholesale-surat': typeof UnstitchedSuitsWholesaleSuratRoute
+  '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/hi/about': typeof HiAboutRoute
   '/hi/diwali-karva-chauth-wholesale-surat': typeof HiDiwaliKarvaChauthWholesaleSuratRoute
@@ -260,6 +277,7 @@ export interface FileRoutesByFullPath {
   '/hi/start-suit-saree-business-from-home': typeof HiStartSuitSareeBusinessFromHomeRoute
   '/hi/surat-dress-material-wholesale-market-online': typeof HiSuratDressMaterialWholesaleMarketOnlineRoute
   '/hi/unstitched-suits-wholesale-surat': typeof HiUnstitchedSuitsWholesaleSuratRoute
+  '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog/': typeof BlogIndexRoute
   '/hi/blog/$slug': typeof HiBlogSlugRoute
   '/hi/blog/': typeof HiBlogIndexRoute
@@ -281,6 +299,7 @@ export interface FileRoutesByTo {
   '/start-suit-saree-business-from-home': typeof StartSuitSareeBusinessFromHomeRoute
   '/surat-dress-material-wholesale-market-online': typeof SuratDressMaterialWholesaleMarketOnlineRoute
   '/unstitched-suits-wholesale-surat': typeof UnstitchedSuitsWholesaleSuratRoute
+  '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/hi/about': typeof HiAboutRoute
   '/hi/diwali-karva-chauth-wholesale-surat': typeof HiDiwaliKarvaChauthWholesaleSuratRoute
@@ -295,6 +314,7 @@ export interface FileRoutesByTo {
   '/hi/start-suit-saree-business-from-home': typeof HiStartSuitSareeBusinessFromHomeRoute
   '/hi/surat-dress-material-wholesale-market-online': typeof HiSuratDressMaterialWholesaleMarketOnlineRoute
   '/hi/unstitched-suits-wholesale-surat': typeof HiUnstitchedSuitsWholesaleSuratRoute
+  '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog': typeof BlogIndexRoute
   '/hi/blog/$slug': typeof HiBlogSlugRoute
   '/hi/blog': typeof HiBlogIndexRoute
@@ -317,6 +337,7 @@ export interface FileRoutesById {
   '/start-suit-saree-business-from-home': typeof StartSuitSareeBusinessFromHomeRoute
   '/surat-dress-material-wholesale-market-online': typeof SuratDressMaterialWholesaleMarketOnlineRoute
   '/unstitched-suits-wholesale-surat': typeof UnstitchedSuitsWholesaleSuratRoute
+  '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/hi_/about': typeof HiAboutRoute
   '/hi_/diwali-karva-chauth-wholesale-surat': typeof HiDiwaliKarvaChauthWholesaleSuratRoute
@@ -331,6 +352,7 @@ export interface FileRoutesById {
   '/hi_/start-suit-saree-business-from-home': typeof HiStartSuitSareeBusinessFromHomeRoute
   '/hi_/surat-dress-material-wholesale-market-online': typeof HiSuratDressMaterialWholesaleMarketOnlineRoute
   '/hi_/unstitched-suits-wholesale-surat': typeof HiUnstitchedSuitsWholesaleSuratRoute
+  '/hi_/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': typeof HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   '/blog/': typeof BlogIndexRoute
   '/hi_/blog/$slug': typeof HiBlogSlugRoute
   '/hi_/blog/': typeof HiBlogIndexRoute
@@ -354,6 +376,7 @@ export interface FileRouteTypes {
     | '/start-suit-saree-business-from-home'
     | '/surat-dress-material-wholesale-market-online'
     | '/unstitched-suits-wholesale-surat'
+    | '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog/$slug'
     | '/hi/about'
     | '/hi/diwali-karva-chauth-wholesale-surat'
@@ -368,6 +391,7 @@ export interface FileRouteTypes {
     | '/hi/start-suit-saree-business-from-home'
     | '/hi/surat-dress-material-wholesale-market-online'
     | '/hi/unstitched-suits-wholesale-surat'
+    | '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog/'
     | '/hi/blog/$slug'
     | '/hi/blog/'
@@ -389,6 +413,7 @@ export interface FileRouteTypes {
     | '/start-suit-saree-business-from-home'
     | '/surat-dress-material-wholesale-market-online'
     | '/unstitched-suits-wholesale-surat'
+    | '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog/$slug'
     | '/hi/about'
     | '/hi/diwali-karva-chauth-wholesale-surat'
@@ -403,6 +428,7 @@ export interface FileRouteTypes {
     | '/hi/start-suit-saree-business-from-home'
     | '/hi/surat-dress-material-wholesale-market-online'
     | '/hi/unstitched-suits-wholesale-surat'
+    | '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog'
     | '/hi/blog/$slug'
     | '/hi/blog'
@@ -424,6 +450,7 @@ export interface FileRouteTypes {
     | '/start-suit-saree-business-from-home'
     | '/surat-dress-material-wholesale-market-online'
     | '/unstitched-suits-wholesale-surat'
+    | '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog/$slug'
     | '/hi_/about'
     | '/hi_/diwali-karva-chauth-wholesale-surat'
@@ -438,6 +465,7 @@ export interface FileRouteTypes {
     | '/hi_/start-suit-saree-business-from-home'
     | '/hi_/surat-dress-material-wholesale-market-online'
     | '/hi_/unstitched-suits-wholesale-surat'
+    | '/hi_/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
     | '/blog/'
     | '/hi_/blog/$slug'
     | '/hi_/blog/'
@@ -460,6 +488,7 @@ export interface RootRouteChildren {
   StartSuitSareeBusinessFromHomeRoute: typeof StartSuitSareeBusinessFromHomeRoute
   SuratDressMaterialWholesaleMarketOnlineRoute: typeof SuratDressMaterialWholesaleMarketOnlineRoute
   UnstitchedSuitsWholesaleSuratRoute: typeof UnstitchedSuitsWholesaleSuratRoute
+  WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute: typeof WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   BlogSlugRoute: typeof BlogSlugRoute
   HiAboutRoute: typeof HiAboutRoute
   HiDiwaliKarvaChauthWholesaleSuratRoute: typeof HiDiwaliKarvaChauthWholesaleSuratRoute
@@ -474,6 +503,7 @@ export interface RootRouteChildren {
   HiStartSuitSareeBusinessFromHomeRoute: typeof HiStartSuitSareeBusinessFromHomeRoute
   HiSuratDressMaterialWholesaleMarketOnlineRoute: typeof HiSuratDressMaterialWholesaleMarketOnlineRoute
   HiUnstitchedSuitsWholesaleSuratRoute: typeof HiUnstitchedSuitsWholesaleSuratRoute
+  HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute: typeof HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute
   BlogIndexRoute: typeof BlogIndexRoute
   HiBlogSlugRoute: typeof HiBlogSlugRoute
   HiBlogIndexRoute: typeof HiBlogIndexRoute
@@ -593,6 +623,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UnstitchedSuitsWholesaleSuratRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': {
+      id: '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      path: '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      fullPath: '/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      preLoaderRoute: typeof WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -698,6 +735,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HiUnstitchedSuitsWholesaleSuratRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hi_/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season': {
+      id: '/hi_/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      path: '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      fullPath: '/hi/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season'
+      preLoaderRoute: typeof HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/hi_/blog/': {
       id: '/hi_/blog/'
       path: '/hi/blog'
@@ -735,6 +779,8 @@ const rootRouteChildren: RootRouteChildren = {
   SuratDressMaterialWholesaleMarketOnlineRoute:
     SuratDressMaterialWholesaleMarketOnlineRoute,
   UnstitchedSuitsWholesaleSuratRoute: UnstitchedSuitsWholesaleSuratRoute,
+  WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute:
+    WhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute,
   BlogSlugRoute: BlogSlugRoute,
   HiAboutRoute: HiAboutRoute,
   HiDiwaliKarvaChauthWholesaleSuratRoute:
@@ -753,6 +799,8 @@ const rootRouteChildren: RootRouteChildren = {
   HiSuratDressMaterialWholesaleMarketOnlineRoute:
     HiSuratDressMaterialWholesaleMarketOnlineRoute,
   HiUnstitchedSuitsWholesaleSuratRoute: HiUnstitchedSuitsWholesaleSuratRoute,
+  HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute:
+    HiWhatSareesAndSuitsShouldResellersStockForTheWeddingSeasonRoute,
   BlogIndexRoute: BlogIndexRoute,
   HiBlogSlugRoute: HiBlogSlugRoute,
   HiBlogIndexRoute: HiBlogIndexRoute,

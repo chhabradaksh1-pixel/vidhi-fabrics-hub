@@ -46,6 +46,8 @@ export function pageCode(pathname: string): string {
   else if (rest === "/how-to-buy-dress-material-unstitched-suits-wholesale-surat-online")
     code = "DMG";
   else if (rest === "/surat-dress-material-wholesale-market-online") code = "SDM";
+  else if (rest === "/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season")
+    code = "WSG";
   else if (rest === "/faq") code = "FAQ";
 
   return hindi ? `${code}H` : code;

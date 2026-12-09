@@ -48,6 +48,7 @@ export function pageCode(pathname: string): string {
   else if (rest === "/surat-dress-material-wholesale-market-online") code = "SDM";
   else if (rest === "/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season")
     code = "WSG";
+  else if (rest === "/surat-saree-wholesale-market") code = "SSM";
   else if (rest === "/faq") code = "FAQ";
   else if (rest === "/privacy-policy") code = "PRI";
 

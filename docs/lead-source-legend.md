@@ -28,6 +28,7 @@ they first reached the site in that browser session.
 | DMG  | Dress material and unstitched suit buying guide `/how-to-buy-dress-material-unstitched-suits-wholesale-surat-online` |
 | SDM  | Surat dress material wholesale market guide `/surat-dress-material-wholesale-market-online` |
 | WSG  | Wedding season saree and suit stocking guide `/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season` |
+| SSM  | Surat saree wholesale market guide `/surat-saree-wholesale-market` |
 | FAQ  | FAQ page `/faq`. The WhatsApp button on that page sends `(ref: FAQ)` with no source suffix. |
 | PRI  | Privacy policy `/privacy-policy` (English only)                          |
 | ERR  | "Page not found" (404) page, at any mistyped or old URL                  |
@@ -40,7 +41,7 @@ they first reached the site in that browser session.
 | SEARCH | Not a page. Homepage smart search WhatsApp button only (no source suffix: the message ends `(ref: SEARCH)`) |
 
 Hindi pages add **H** to the page code: HOMH, SARH, USUH, DRSH, BLGH, BLIH, ABTH, RESH, ORGH,
-FESH, COMH, GUIH, PBGH, DMGH, SDMH, WSGH, FAQH, ERRH (a 404 under `/hi/...`). PSAREE, USUIT, SEARCH, LLM and the FAQ button ref stay the same on the Hindi pages. The privacy policy is English only, so its code stays PRI.
+FESH, COMH, GUIH, PBGH, DMGH, SDMH, WSGH, SSMH, FAQH, ERRH (a 404 under `/hi/...`). PSAREE, USUIT, SEARCH, LLM and the FAQ button ref stay the same on the Hindi pages. The privacy policy is English only, so its code stays PRI.
 
 The Reseller Circle join form sends `form=reseller-circle` with `ref_code` such
 as `COM-IG`. This means the person _asked to join_ from the website. It is not

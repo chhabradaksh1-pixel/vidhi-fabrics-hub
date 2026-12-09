@@ -18,6 +18,7 @@ export const LANDING_PAGES_WITH_HINDI: readonly string[] = [
   "/how-to-buy-dress-material-unstitched-suits-wholesale-surat-online",
   "/surat-dress-material-wholesale-market-online",
   "/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season",
+  "/surat-saree-wholesale-market",
   "/faq",
 ];
 

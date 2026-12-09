@@ -69,6 +69,14 @@ export const POLYESTER_EN: WholesaleCopy = {
     [
       "We make some lines ourselves and also supply from Surat's wider textile market, so one business answers for the order.",
     ],
+    [
+      "Georgette sarees wholesale in Surat are polyester sarees with a georgette feel: a lighter drape and a soft fall, in colours from the current catalogue. The guide to the ",
+      {
+        href: "/surat-saree-wholesale-market",
+        text: "Surat saree wholesale market",
+      },
+      " sets out how to buy direct from a maker.",
+    ],
   ],
   sections: [
     {
@@ -170,6 +178,14 @@ export const POLYESTER_HI: WholesaleCopy = {
     ],
     [
       "कुछ लाइनें हम खुद बनाते हैं और बाकी सूरत के बड़े कपड़ा बाज़ार से लाते हैं, इसलिए ऑर्डर का जवाब एक ही कारोबार देता है।",
+    ],
+    [
+      "सूरत में जॉर्जेट साड़ी होलसेल उसी पॉलिएस्टर रेंज का हिस्सा है। कपड़ा हाथ में हलका रहता है और गिरना मुलायम, रंग ताज़ा कैटलॉग के। सीधे निर्माता से खरीदने का तरीका ",
+      {
+        href: "/surat-saree-wholesale-market",
+        text: "सूरत साड़ी होलसेल मार्केट",
+      },
+      " वाली गाइड में है।",
     ],
   ],
   sections: [

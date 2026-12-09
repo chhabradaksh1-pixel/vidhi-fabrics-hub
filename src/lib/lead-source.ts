@@ -50,6 +50,7 @@ export function pageCode(pathname: string): string {
     code = "WSG";
   else if (rest === "/surat-saree-wholesale-market") code = "SSM";
   else if (rest === "/faq") code = "FAQ";
+  else if (rest === "/privacy-policy") code = "PRI";
 
   return hindi ? `${code}H` : code;
 }

@@ -26,7 +26,7 @@ export const BUSINESS = {
   email: "sales@vidhifabrics.com",
   /** GST registration, confirmed by the owner on 3 October 2026. Gujarat (24). */
   gstin: "24ABFPC2380K1ZW",
-  opens: "11:00",
+  opens: "10:30",
   closes: "21:00",
   days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
 } as const;

@@ -49,6 +49,7 @@ export function pageCode(pathname: string): string {
   else if (rest === "/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season")
     code = "WSG";
   else if (rest === "/faq") code = "FAQ";
+  else if (rest === "/privacy-policy") code = "PRI";
 
   return hindi ? `${code}H` : code;
 }

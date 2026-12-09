@@ -38,6 +38,10 @@ const SHORT_PATHS: Record<string, string> = {
  * the English page, because that policy is English only.
  */
 const LEGACY_PATHS: Record<string, string> = {
+  // Generic shop words. The homepage is the catalogue of every category
+  // (polyester sarees, dress material, unstitched suits, organza and net),
+  // so it is the closest live page. There is no single fabrics or products
+  // category to send these to.
   "/fabrics": "/",
   "/fabric": "/",
   "/products": "/",
@@ -57,6 +61,21 @@ const LEGACY_PATHS: Record<string, string> = {
   "/contact": "/",
   "/contact-us": "/",
   "/privacy": "/privacy-policy",
+  // Placeholder Fabric Desk articles removed on 12 September 2026, still
+  // returning 404. Each goes to the live guide that replaced that topic.
+  "/blog/reading-a-surat-quotation": "/blog/how-to-read-a-fabric-spec",
+  "/blog/linen-blends-and-price-stability": "/blog/why-similar-sarees-have-different-prices",
+  "/blog/booking-capacity-before-festive": "/blog/karva-chauth-diwali-festive-stock",
+  // Guides that have their own URL also 404 under /blog/<slug>.
+  "/blog/how-to-buy-polyester-sarees-wholesale-surat":
+    "/how-to-buy-polyester-sarees-wholesale-surat",
+  "/blog/start-suit-saree-business-from-home": "/start-suit-saree-business-from-home",
+  "/blog/how-to-buy-dress-material-unstitched-suits-wholesale-surat-online":
+    "/how-to-buy-dress-material-unstitched-suits-wholesale-surat-online",
+  "/blog/surat-dress-material-wholesale-market-online":
+    "/surat-dress-material-wholesale-market-online",
+  "/blog/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season":
+    "/what-sarees-and-suits-should-resellers-stock-for-the-wedding-season",
 };
 
 const LEGACY_ENGLISH_ONLY = new Set(["/privacy"]);
@@ -70,6 +89,10 @@ export const LEGACY_REDIRECT_STATUS = 301;
 /** Target for a retired URL, or null. Keeps a Hindi prefix when the page exists in Hindi. */
 export function legacyRedirectTarget(pathname: string): string | null {
   const clean = pathname.toLowerCase().replace(/\/+$/, "") || "/";
+  // The policy is English only. /hi/privacy already resolves via /privacy;
+  // the full Hindi path does not, and must not be mapped as /privacy-policy
+  // or the English page would redirect to itself.
+  if (clean === "/hi/privacy-policy") return "/privacy-policy";
   const hindi = clean.startsWith("/hi/");
   const key = hindi ? clean.slice(3) : clean;
   const target = LEGACY_PATHS[key];
